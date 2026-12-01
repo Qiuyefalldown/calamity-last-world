@@ -1,0 +1,65 @@
+# 本机指令、工具链与私有运行环境
+/AGENTS.md
+/Godot*/
+/tools/**
+!/tools/*.mjs
+!/tools/build_tarot_art.py
+/music-inbox/
+/third_party/
+/exports/
+
+# 密钥、会话与本地环境配置
+/.env
+/.env.*
+/.gitcredentials
+/.git-credentials/
+/.credentials/
+/.auth/
+/.sessions/
+**/.env
+**/.env.*
+**/.gitcredentials
+**/.git-credentials/
+**/.credentials/
+**/.auth/
+**/.sessions/
+*.keystore
+*.jks
+*.p12
+*.pfx
+
+# 构建产物与临时文件
+/game/.godot/
+/game/export_presets.cfg
+*.apk
+*.aab
+*.log
+*.tmp
+*.temp
+*.pyc
+__pycache__/
+
+# 原始美术不公开，只保留塔罗提示词清单
+/art-source/**
+!/art-source/tarot-2026-11-05/
+/art-source/tarot-2026-11-05/**
+!/art-source/tarot-2026-11-05/manifest.json
+
+# 游戏内 Wiki 原图与用户音乐不公开，仅保留来源清单
+/game/assets/sprites/**
+!/game/assets/sprites/sources.json
+/game/assets/music/**
+!/game/assets/music/sources.json
+
+# 只公开整理后的演示图和选定规则/验收文件
+/docs/**
+!/docs/showcase/
+!/docs/showcase/**
+!/docs/内容Mod接口.md
+!/docs/地区增援波次.md
+!/docs/元素之灵与特性.md
+!/docs/史莱姆系列规则与接入.md
+!/docs/星辉祭坛规则.md
+!/docs/恶魔契约规则.md
+!/docs/difficulty-validation.json
+!/docs/tarot-art-validation.json

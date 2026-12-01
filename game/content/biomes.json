@@ -1,0 +1,15 @@
+{
+  "stage_themes": ["desert", "corruption", "underworld", "jungle", "dungeon", "cosmos", "lab", "sulfur"],
+  "themes": [
+    {"id":"grassland","name":"草地","terrain":"grass","palette":{"ground":"24392f","ground_alt":"293f33","ground_light":"385342","bg":"101a1a","table":"182a28","trim":"62785c","detail":"8ca178","accent":"d4bd82","text":"e7e2cf"},"decor":["grass","flower","mushroom","stone"]},
+    {"id":"desert","name":"荒漠","terrain":"sand","palette":{"ground":"4b3d2e","ground_alt":"514332","ground_light":"66533b","bg":"211b17","table":"33271d","trim":"8a7049","detail":"b19362","accent":"ddc183","text":"efe4cf"},"decor":["tuft","cactus","rock","bone"]},
+    {"id":"snow","name":"雪原","terrain":"snow","palette":{"ground":"354750","ground_alt":"3a4d57","ground_light":"4b626b","bg":"111a22","table":"1e303b","trim":"718a91","detail":"a4c1c4","accent":"d6e8e5","text":"edf5ee"},"decor":["ice","snow_pine","stone","crystal"]},
+    {"id":"corruption","name":"腐化边界","terrain":"corruption","palette":{"ground":"302b3b","ground_alt":"362e42","ground_light":"48354b","bg":"171521","table":"241d2c","trim":"6e5274","detail":"98769a","accent":"c49bc0","text":"eee2ea"},"decor":["dead_tree","spore","stone","crystal"]},
+    {"id":"jungle","name":"丛林","terrain":"jungle","palette":{"ground":"263b2c","ground_alt":"2b422f","ground_light":"38523a","bg":"111b17","table":"1c2d23","trim":"58724b","detail":"86a05d","accent":"c1c27a","text":"e8e8d4"},"decor":["grass","fern","mushroom","stone"]},
+    {"id":"underworld","name":"地狱","terrain":"ash","palette":{"ground":"392b2a","ground_alt":"40302d","ground_light":"523833","bg":"1d1517","table":"2c1c1b","trim":"765044","detail":"a2634b","accent":"dd9860","text":"f0dfce"},"decor":["bone","ember","rock","dead_tree"]},
+    {"id":"dungeon","name":"雪地墓穴","terrain":"snow","palette":{"ground":"323640","ground_alt":"373b45","ground_light":"464b53","bg":"151821","table":"222632","trim":"666b73","detail":"9298a0","accent":"c1b58d","text":"e8e5dc"},"decor":["ice","snow_pine","bone","crystal"]},
+    {"id":"cosmos","name":"宇宙裂隙","terrain":"cosmos","palette":{"ground":"23253e","ground_alt":"292a46","ground_light":"373752","bg":"11121f","table":"1b1d32","trim":"56517c","detail":"827fac","accent":"b5a7e4","text":"ece9f4"},"decor":["star","crystal","stone","spore"]},
+    {"id":"lab","name":"兵工厂","terrain":"metal","palette":{"ground":"343a3d","ground_alt":"394044","ground_light":"4a5558","bg":"151a1d","table":"222a2e","trim":"687b7e","detail":"8aa4a3","accent":"a9d4cb","text":"e5efeb"},"decor":["metal","crystal","stone","light"]},
+    {"id":"sulfur","name":"硫磺火祭坛","terrain":"sulfur","palette":{"ground":"49302c","ground_alt":"50342e","ground_light":"623c32","bg":"211516","table":"321f1c","trim":"845144","detail":"b76e4b","accent":"e0a05d","text":"f2e2cf"},"decor":["ember","bone","rock","dead_tree"]}
+  ]
+}

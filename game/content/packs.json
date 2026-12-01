@@ -1,0 +1,21 @@
+{
+  "fallback_non_boss": true,
+  "defeated_boss_pool": true,
+  "rarity_weights": {"common":1,"rare":0.75,"spell":0.5,"boss":0.09},
+  "packs": [
+    {"id":"desert","name":"荒漠补给包","region":"荒漠","biome":"desert","theme":"沙尘与地底","allowed_rarities":["common","spell","rare","boss"],"card_ids":["skeleton","eye","granite","heal","bolt","desert"],"draw_count":3,"choose_count":1,"ore_price":6},
+    {"id":"slimegod","name":"腐化补给包","region":"腐化边界","biome":"corruption","theme":"分裂与孢子","allowed_rarities":["common","spell","rare","boss"],"card_ids":["blue_slime","spider","mushroom","spore","net","slimegod"],"draw_count":3,"choose_count":1,"ore_price":6},
+    {"id":"wall","name":"地狱补给包","region":"地狱","biome":"underworld","theme":"火焰与献祭","allowed_rarities":["common","spell","rare","boss"],"card_ids":["imp","zombie","battery","flare","heal","wall"],"draw_count":3,"choose_count":1,"ore_price":6},
+    {"id":"ravager","name":"瘟疫补给包","region":"瘟疫丛林","biome":"jungle","theme":"毒素与构装","allowed_rarities":["common","spell","rare","boss"],"card_ids":["hornet","drone","crab","spore","shield","ravager"],"draw_count":3,"choose_count":1,"ore_price":6},
+    {"id":"polter","name":"幽魂补给包","region":"幽魂地牢","biome":"dungeon","theme":"亡者与回忆","allowed_rarities":["common","spell","rare","boss"],"card_ids":["skeleton","spider","recall","shield","bolt","polter"],"draw_count":3,"choose_count":1,"ore_price":6},
+    {"id":"dog","name":"宇宙补给包","region":"宇宙裂隙","biome":"cosmos","theme":"星界与贯穿","allowed_rarities":["common","spell","rare","boss"],"card_ids":["eye","pixie","flare","battery","crystal","dog"],"draw_count":3,"choose_count":1,"ore_price":6},
+    {"id":"exo","name":"星流补给包","region":"兵工厂","biome":"lab","theme":"机械与蓄能","allowed_rarities":["common","spell","rare","boss"],"card_ids":["wulfrum","drone","crystal","battery","shield","exo"],"draw_count":3,"choose_count":1,"ore_price":6},
+    {"id":"calamitas","name":"硫火补给包","region":"硫磺火祭坛","biome":"sulfur","theme":"火焰与终局","allowed_rarities":["common","spell","rare","boss"],"card_ids":["imp","hornet","flare","heal","recall","calamitas"],"draw_count":3,"choose_count":1,"ore_price":6},
+    {"id":"snow","name":"雪原补给包","region":"雪原","biome":"snow","theme":"冰息与护甲","allowed_rarities":["common","spell","rare"],"card_ids":["flinx","crab","turtle","shield","heal","granite"],"draw_count":3,"choose_count":1,"ore_price":6},
+    {"id":"grass","name":"草地补给包","region":"草地","biome":"grassland","theme":"自然与疗愈","allowed_rarities":["common","spell","rare"],"card_ids":["mushroom","blue_slime","hornet","spore","heal","pixie"],"draw_count":3,"choose_count":1,"ore_price":6},
+    {"id":"slime_series","name":"史莱姆卡牌包","region":"腐化边界","biome":"corruption","theme":"凝胶与融合","allowed_rarities":["common","spell","rare"],"card_ids":["blue_slime","red_slime","yellow_slime","green_slime","purple_slime","ebonian_blight_slime","crimulan_blight_slime","gelpick","purified_gel","blighted_gel","slime_puppet_staff","overloaded_sludge","gel_dart","gelitic_blade","statigel_armor","electrolyte_gel_pack","jelly_charged_battery","life_jelly"],"draw_count":3,"choose_count":1,"ore_price":6,"defeated_boss_pool":false,"fallback_non_boss":false},
+    {"id":"elemental_spirits","name":"元素之灵卡牌包","region":"腐化边界","biome":"corruption","theme":"古灵、潮歌与沙暴","allowed_rarities":["rare","boss","spell"],"card_ids":["earth_elemental","cloud_elemental","anahita","brimstone_elemental","oasis_elemental","sand_elemental","elemental_heart"],"draw_count":3,"choose_count":1,"ore_price":6,"defeated_boss_pool":false,"fallback_non_boss":false}
+  ]
+}
+
+

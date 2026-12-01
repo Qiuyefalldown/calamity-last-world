@@ -1,0 +1,475 @@
+{
+  "slime": {
+    "file": "slime.png",
+    "source": "https://terraria.wiki.gg/wiki/File:Blue_Slime.png",
+    "url": "https://terraria.wiki.gg/images/Blue_Slime.png?26f279",
+    "width": 32,
+    "height": 22
+  },
+  "baby": {
+    "file": "baby.png",
+    "source": "https://terraria.wiki.gg/wiki/File:Slimeling.png",
+    "url": "https://terraria.wiki.gg/images/Slimeling.png?745340",
+    "width": 26,
+    "height": 18
+  },
+  "zombie": {
+    "file": "zombie.png",
+    "source": "https://terraria.wiki.gg/wiki/File:Zombie.png",
+    "url": "https://terraria.wiki.gg/images/Zombie.png?be7d14",
+    "width": 34,
+    "height": 46
+  },
+  "eye": {
+    "file": "eye.png",
+    "source": "https://terraria.wiki.gg/wiki/File:Demon_Eye.png",
+    "url": "https://terraria.wiki.gg/images/Demon_Eye.png?2ea0ce",
+    "width": 36,
+    "height": 22
+  },
+  "turtle": {
+    "file": "turtle.png",
+    "source": "https://terraria.wiki.gg/wiki/File:Giant_Tortoise.png",
+    "url": "https://terraria.wiki.gg/images/Giant_Tortoise.png?367169",
+    "width": 72,
+    "height": 42
+  },
+  "mushroom": {
+    "file": "mushroom.png",
+    "source": "https://terraria.wiki.gg/wiki/File:Glowing_Mushroom.png",
+    "url": "https://terraria.wiki.gg/images/Glowing_Mushroom.png?d5da5e",
+    "width": 22,
+    "height": 24
+  },
+  "skeleton": {
+    "file": "skeleton.png",
+    "source": "https://terraria.wiki.gg/wiki/File:Skeleton.png",
+    "url": "https://terraria.wiki.gg/images/Skeleton.png?aea2b2",
+    "width": 30,
+    "height": 46
+  },
+  "hornet": {
+    "file": "hornet.png",
+    "source": "https://terraria.wiki.gg/wiki/File:Hornet.png",
+    "url": "https://terraria.wiki.gg/images/Hornet.png?2789a3",
+    "width": 44,
+    "height": 38
+  },
+  "heal": {
+    "file": "heal.png",
+    "source": "https://terraria.wiki.gg/wiki/File:Healing_Potion.png",
+    "url": "https://terraria.wiki.gg/images/Healing_Potion.png?2e776b",
+    "width": 20,
+    "height": 26
+  },
+  "bolt": {
+    "file": "bolt.png",
+    "source": "https://terraria.wiki.gg/wiki/File:Water_Bolt.png",
+    "url": "https://terraria.wiki.gg/images/Water_Bolt.png?8f25bf",
+    "width": 28,
+    "height": 30
+  },
+  "granite": {
+    "file": "granite.png",
+    "source": "https://terraria.wiki.gg/wiki/File:Granite_Elemental.png",
+    "url": "https://terraria.wiki.gg/images/Granite_Elemental.png?59f9fb",
+    "width": 40,
+    "height": 34
+  },
+  "spider": {
+    "file": "spider.png",
+    "source": "https://terraria.wiki.gg/wiki/File:Wall_Creeper.png",
+    "url": "https://terraria.wiki.gg/images/Wall_Creeper.png?66f82a",
+    "width": 56,
+    "height": 52
+  },
+  "imp": {
+    "file": "imp.png",
+    "source": "https://terraria.wiki.gg/wiki/File:Fire_Imp.png",
+    "url": "https://terraria.wiki.gg/images/Fire_Imp.png?54f80f",
+    "width": 38,
+    "height": 44
+  },
+  "flinx": {
+    "file": "flinx.png",
+    "source": "https://terraria.wiki.gg/wiki/File:Snow_Flinx.png",
+    "url": "https://terraria.wiki.gg/images/Snow_Flinx.png?2c95bb",
+    "width": 34,
+    "height": 34
+  },
+  "crab": {
+    "file": "crab.png",
+    "source": "https://terraria.wiki.gg/wiki/File:Crab.png",
+    "url": "https://terraria.wiki.gg/images/Crab.png?15b3c0",
+    "width": 32,
+    "height": 24
+  },
+  "pixie": {
+    "file": "pixie.png",
+    "source": "https://terraria.wiki.gg/wiki/File:Pixie.png",
+    "url": "https://terraria.wiki.gg/images/Pixie.png?c44dbc",
+    "width": 42,
+    "height": 30
+  },
+  "crystal": {
+    "file": "crystal.png",
+    "source": "https://terraria.wiki.gg/wiki/File:Crystal_Shard.png",
+    "url": "https://terraria.wiki.gg/images/Crystal_Shard.png?59de4d",
+    "width": 22,
+    "height": 24
+  },
+  "recall": {
+    "file": "recall.png",
+    "source": "https://terraria.wiki.gg/wiki/File:Magic_Mirror.png",
+    "url": "https://terraria.wiki.gg/images/Magic_Mirror.png?535741",
+    "width": 24,
+    "height": 24
+  },
+  "net": {
+    "file": "net.png",
+    "source": "https://terraria.wiki.gg/wiki/File:Bug_Net.png",
+    "url": "https://terraria.wiki.gg/images/Bug_Net.png?9ea5e0",
+    "width": 36,
+    "height": 40
+  },
+  "shield": {
+    "file": "shield.png",
+    "source": "https://terraria.wiki.gg/wiki/File:Cobalt_Shield.png",
+    "url": "https://terraria.wiki.gg/images/Cobalt_Shield.png?2e0cc8",
+    "width": 30,
+    "height": 28
+  },
+  "flare": {
+    "file": "flare.png",
+    "source": "https://terraria.wiki.gg/wiki/File:Flower_of_Fire.png",
+    "url": "https://terraria.wiki.gg/images/Flower_of_Fire.png?515566",
+    "width": 30,
+    "height": 28
+  },
+  "spore": {
+    "file": "spore.png",
+    "source": "https://terraria.wiki.gg/wiki/File:Jungle_Spores.png",
+    "url": "https://terraria.wiki.gg/images/Jungle_Spores.png?b86d6e",
+    "width": 20,
+    "height": 18
+  },
+  "wulfrum": {
+    "file": "wulfrum.png",
+    "source": "https://calamitymod.wiki.gg/wiki/File:Wulfrum_Rover.png",
+    "url": "https://calamitymod.wiki.gg/images/Wulfrum_Rover.png?e6d4ce",
+    "width": 44,
+    "height": 38
+  },
+  "desert": {
+    "file": "desert.png",
+    "source": "https://calamitymod.wiki.gg/wiki/File:Desert_Scourge.png",
+    "url": "https://calamitymod.wiki.gg/images/Desert_Scourge.png?2d4683",
+    "width": 438,
+    "height": 150
+  },
+  "ravager": {
+    "file": "ravager.png",
+    "source": "https://calamitymod.wiki.gg/wiki/File:Ravager.png",
+    "url": "https://calamitymod.wiki.gg/images/Ravager.png?219546",
+    "width": 334,
+    "height": 208
+  },
+  "polter": {
+    "file": "polter.png",
+    "source": "https://calamitymod.wiki.gg/wiki/File:Polterghast.png",
+    "url": "https://calamitymod.wiki.gg/images/Polterghast.png?b5226f",
+    "width": 90,
+    "height": 148
+  },
+  "dog": {
+    "file": "dog.png",
+    "source": "https://calamitymod.wiki.gg/wiki/File:The_Devourer_of_Gods.png",
+    "url": "https://calamitymod.wiki.gg/images/The_Devourer_of_Gods.png?57723a",
+    "width": 436,
+    "height": 106
+  },
+  "calamitas": {
+    "file": "calamitas.png",
+    "source": "https://calamitymod.wiki.gg/wiki/File:Supreme_Witch,_Calamitas.png",
+    "url": "https://calamitymod.wiki.gg/images/Supreme_Witch%2C_Calamitas.png?7df009",
+    "width": 34,
+    "height": 46
+  },
+  "drone": {
+    "file": "drone.png",
+    "source": "https://calamitymod.wiki.gg/wiki/File:Wulfrum_Drone.png",
+    "url": "https://calamitymod.wiki.gg/images/Wulfrum_Drone.png?43ff0a",
+    "width": 32,
+    "height": 32
+  },
+  "battery": {
+    "file": "battery.png",
+    "source": "https://calamitymod.wiki.gg/wiki/File:Wulfrum_Battery.png",
+    "url": "https://calamitymod.wiki.gg/images/Wulfrum_Battery.png?adc7c6",
+    "width": 20,
+    "height": 28
+  },
+  "slimegod": {
+    "file": "slimegod.png",
+    "source": "https://calamitymod.wiki.gg/wiki/File:Slime_God_Core.png",
+    "url": "https://calamitymod.wiki.gg/images/Slime_God_Core.png?300b43",
+    "width": 50,
+    "height": 50
+  },
+  "slimegod_crimulan": {
+    "file": "slimegod_crimulan.png",
+    "source": "https://calamitymod.wiki.gg/wiki/File:Crimulan_Paladin.png",
+    "url": "https://calamitymod.wiki.gg/images/Crimulan_Paladin.png?d40c63",
+    "width": 154,
+    "height": 100
+  },
+  "slimegod_ebonian": {
+    "file": "slimegod_ebonian.png",
+    "source": "https://calamitymod.wiki.gg/wiki/File:Ebonian_Paladin.png",
+    "url": "https://calamitymod.wiki.gg/images/Ebonian_Paladin.png?b000b3",
+    "width": 152,
+    "height": 100
+  },
+  "exo": {
+    "file": "exo.png",
+    "source": "https://calamitymod.wiki.gg/wiki/File:Exo_Mechs.png",
+    "url": "https://calamitymod.wiki.gg/images/Exo_Mechs.png?90d79e",
+    "width": 660,
+    "height": 438
+  },
+  "wall": {
+    "file": "wall.png",
+    "source": "https://terraria.wiki.gg/wiki/File:Wall_of_Flesh.png",
+    "url": "https://terraria.wiki.gg/images/Wall_of_Flesh.png?e37f51",
+    "width": 209,
+    "height": 420
+  },
+  "merchant": {
+    "file": "merchant.png",
+    "source": "https://terraria.wiki.gg/wiki/File:Merchant.png",
+    "url": "https://terraria.wiki.gg/images/Merchant.png?b4d9c3",
+    "width": 30,
+    "height": 44
+  },
+  "gelpick": {
+    "file": "gelpick.png",
+    "source": "https://calamitymod.wiki.gg/wiki/File:Gelpick.png",
+    "url": "https://calamitymod.wiki.gg/images/Gelpick.png?cfd04d",
+    "width": 46,
+    "height": 48
+  },
+  "purified_gel": {
+    "file": "purified_gel.png",
+    "source": "https://calamitymod.wiki.gg/wiki/File:Purified_Gel.png",
+    "url": "https://calamitymod.wiki.gg/images/Purified_Gel.png?e9159e",
+    "width": 20,
+    "height": 36
+  },
+  "blighted_gel": {
+    "file": "blighted_gel.png",
+    "source": "https://calamitymod.wiki.gg/wiki/File:Blighted_Gel.png",
+    "url": "https://calamitymod.wiki.gg/images/Blighted_Gel.png?9ffa96",
+    "width": 16,
+    "height": 18
+  },
+  "slime_puppet_staff": {
+    "file": "slime_puppet_staff.png",
+    "source": "https://calamitymod.wiki.gg/wiki/File:Slime_Puppet_Staff.png",
+    "url": "https://calamitymod.wiki.gg/images/Slime_Puppet_Staff.png?700341",
+    "width": 32,
+    "height": 34
+  },
+  "overloaded_sludge": {
+    "file": "overloaded_sludge.png",
+    "source": "https://calamitymod.wiki.gg/wiki/File:Overloaded_Sludge.png",
+    "url": "https://calamitymod.wiki.gg/images/Overloaded_Sludge.png?67c98e",
+    "width": 36,
+    "height": 36
+  },
+  "gel_dart": {
+    "file": "gel_dart.png",
+    "source": "https://calamitymod.wiki.gg/wiki/File:Gel_Dart.png",
+    "url": "https://calamitymod.wiki.gg/images/Gel_Dart.png?e85f0f",
+    "width": 26,
+    "height": 54
+  },
+  "gelitic_blade": {
+    "file": "gelitic_blade.png",
+    "source": "https://calamitymod.wiki.gg/wiki/File:Gelitic_Blade.png",
+    "url": "https://calamitymod.wiki.gg/images/Gelitic_Blade.png?c6ad8e",
+    "width": 44,
+    "height": 70
+  },
+  "statigel_armor": {
+    "file": "statigel_armor.png",
+    "source": "https://calamitymod.wiki.gg/wiki/File:Statigel_Armor.png",
+    "url": "https://calamitymod.wiki.gg/images/Statigel_Armor.png?2c860f",
+    "width": 30,
+    "height": 22
+  },
+  "electrolyte_gel_pack": {
+    "file": "electrolyte_gel_pack.png",
+    "source": "https://calamitymod.wiki.gg/wiki/File:Electrolyte_Gel_Pack.png",
+    "url": "https://calamitymod.wiki.gg/images/Electrolyte_Gel_Pack.png?615c08",
+    "width": 34,
+    "height": 26
+  },
+  "jelly_charged_battery": {
+    "file": "jelly_charged_battery.png",
+    "source": "https://calamitymod.wiki.gg/wiki/File:Jelly-Charged_Battery.png",
+    "url": "https://calamitymod.wiki.gg/images/Jelly-Charged_Battery.png?8a93c7",
+    "width": 32,
+    "height": 36
+  },
+  "life_jelly": {
+    "file": "life_jelly.png",
+    "source": "https://calamitymod.wiki.gg/wiki/File:Life_Jelly.png",
+    "url": "https://calamitymod.wiki.gg/images/Life_Jelly.png?26fc36",
+    "width": 18,
+    "height": 40
+  },
+  "ebonian_blight_slime": {
+    "file": "ebonian_blight_slime.png",
+    "source": "https://calamitymod.wiki.gg/wiki/File:Ebonian_Blight_Slime.png",
+    "url": "https://calamitymod.wiki.gg/images/Ebonian_Blight_Slime.png?42a8d1",
+    "width": 70,
+    "height": 46
+  },
+  "crimulan_blight_slime": {
+    "file": "crimulan_blight_slime.png",
+    "source": "https://calamitymod.wiki.gg/wiki/File:Crimulan_Blight_Slime.png",
+    "url": "https://calamitymod.wiki.gg/images/Crimulan_Blight_Slime.png?ebb7f5",
+    "width": 70,
+    "height": 46
+  },
+  "red_slime": {
+    "file": "red_slime.png",
+    "source": "https://terraria.wiki.gg/wiki/File:Red_Slime.png",
+    "url": "https://terraria.wiki.gg/images/Red_Slime.png?70dd8b",
+    "width": 32,
+    "height": 22
+  },
+  "yellow_slime": {
+    "file": "yellow_slime.png",
+    "source": "https://terraria.wiki.gg/wiki/File:Yellow_Slime.png",
+    "url": "https://terraria.wiki.gg/images/Yellow_Slime.png?222707",
+    "width": 32,
+    "height": 22
+  },
+  "green_slime": {
+    "file": "green_slime.png",
+    "source": "https://terraria.wiki.gg/wiki/File:Green_Slime.png",
+    "url": "https://terraria.wiki.gg/images/Green_Slime.png?737ede",
+    "width": 32,
+    "height": 22
+  },
+  "purple_slime": {
+    "file": "purple_slime.png",
+    "source": "https://terraria.wiki.gg/wiki/File:Purple_Slime.png",
+    "url": "https://terraria.wiki.gg/images/Purple_Slime.png?6a3c15",
+    "width": 32,
+    "height": 22
+  },
+  "token_king_slime": {
+    "file": "token_king_slime.png",
+    "source": "https://terraria.wiki.gg/wiki/File:King_Slime.png",
+    "url": "https://terraria.wiki.gg/images/King_Slime.png?ecd950",
+    "width": 162,
+    "height": 144
+  },
+  "token_gel": {
+    "file": "token_gel.png",
+    "source": "https://terraria.wiki.gg/wiki/File:Gel.png",
+    "url": "https://terraria.wiki.gg/images/Gel.png?435b96",
+    "width": 16,
+    "height": 14
+  },
+  "earth_elemental": {
+    "file": "earth_elemental.png",
+    "source": "https://calamitymod.wiki.gg/wiki/File:Earth_Elemental.png",
+    "url": "https://calamitymod.wiki.gg/images/Earth_Elemental.png?5835f8",
+    "width": 246,
+    "height": 232
+  },
+  "cloud_elemental": {
+    "file": "cloud_elemental.png",
+    "source": "https://calamitymod.wiki.gg/wiki/File:Cloud_Elemental.png",
+    "url": "https://calamitymod.wiki.gg/images/Cloud_Elemental.png?376556",
+    "width": 120,
+    "height": 156
+  },
+  "anahita": {
+    "file": "anahita.png",
+    "source": "https://calamitymod.wiki.gg/wiki/File:Anahita.png",
+    "url": "https://calamitymod.wiki.gg/images/Anahita.png?af5059",
+    "width": 100,
+    "height": 180
+  },
+  "brimstone_elemental": {
+    "file": "brimstone_elemental.png",
+    "source": "https://calamitymod.wiki.gg/wiki/File:Brimstone_Elemental.png",
+    "url": "https://calamitymod.wiki.gg/images/Brimstone_Elemental.png?d65381",
+    "width": 110,
+    "height": 178
+  },
+  "oasis_elemental": {
+    "file": "oasis_elemental.png",
+    "source": "https://calamitymod.wiki.gg/wiki/File:Sand_Elemental_(minion).png",
+    "url": "https://calamitymod.wiki.gg/images/Sand_Elemental_%28minion%29.png?4cdb6a",
+    "width": 54,
+    "height": 114,
+    "reference_key": "sand_elemental_minion"
+  },
+  "token_cataclysm": {
+    "file": "token_cataclysm.png",
+    "source": "https://calamitymod.wiki.gg/wiki/File:Cataclysm.png",
+    "url": "https://calamitymod.wiki.gg/images/Cataclysm.png?565b44",
+    "width": 190,
+    "height": 206
+  },
+  "token_catastrophe": {
+    "file": "token_catastrophe.png",
+    "source": "https://calamitymod.wiki.gg/wiki/File:Catastrophe.png",
+    "url": "https://calamitymod.wiki.gg/images/Catastrophe.png?ee83fb",
+    "width": 220,
+    "height": 224
+  },
+  "sand_elemental": {
+    "file": "sand_elemental.png",
+    "source": "https://terraria.wiki.gg/wiki/File:Sand_Elemental.gif",
+    "url": "https://terraria.wiki.gg/images/Sand_Elemental.gif?c85fba",
+    "width": 76,
+    "height": 110
+  },
+  "token_sandstorm": {
+    "file": "token_sandstorm.png",
+    "source": "https://terraria.wiki.gg/wiki/File:Ancient_Storm.png",
+    "url": "https://terraria.wiki.gg/images/Ancient_Storm.png?5d83c2",
+    "width": 60,
+    "height": 60
+  },
+  "scenery_tree": {
+    "file": "scenery_tree.png",
+    "source": "https://terraria.wiki.gg/wiki/File:Tree.png",
+    "url": "https://terraria.wiki.gg/images/Tree.png",
+    "width": 76,
+    "height": 142
+  },
+  "scenery_stone": {
+    "file": "scenery_stone.png",
+    "source": "https://terraria.wiki.gg/wiki/File:Stone_Block_(placed).png",
+    "url": "https://terraria.wiki.gg/images/Stone_Block_%28placed%29.png",
+    "width": 48,
+    "height": 48
+  },
+  "elemental_heart": {
+    "file": "elemental_heart.png",
+    "source": "https://github.com/CalamityTeam/CalamityModPublic/blob/1.4.4/Items/Accessories/HeartoftheElements.png",
+    "url": "https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1.4.4/Items/Accessories/HeartoftheElements.png",
+    "wiki_page": "https://calamitymod.wiki.gg/wiki/Heart_of_the_Elements",
+    "width": 32,
+    "height": 256,
+    "frames": 8,
+    "display_frame": 0
+  }
+}

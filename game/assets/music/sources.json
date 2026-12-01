@@ -1,0 +1,61 @@
+{
+  "provenance": "User-supplied local audio files; user reported downloading from NetEase Cloud Music.",
+  "tracks": {
+    "ambient": {
+      "title": "The Tale of a Cruel World",
+      "original_filename": "DM DOKURO - The Tale of a Cruel World.mp3",
+      "file": "ambient.mp3",
+      "size": 10761748,
+      "sha256": "49ab4cd2da908e75152489f51faeb6df0cdf34caef01c8bed3d84875a539a624"
+    },
+    "desert": {
+      "title": "Guardian of the Former Seas",
+      "original_filename": "DM DOKURO - Guardian of the Former Seas.mp3",
+      "file": "desert.mp3",
+      "size": 11287336,
+      "sha256": "987aaceddfecf20aec85c23c04752877dddf24d149ceb536cc35a736e4d1e591"
+    },
+    "slimegod": {
+      "title": "Return to Slime",
+      "original_filename": "DM DOKURO,SixteenInMono - Return to Slime.mp3",
+      "file": "slimegod.mp3",
+      "size": 12068903,
+      "sha256": "679d6596f51b418ee529e0a93023f3fc9aa6ae83e23d6bd0878030243cec1e51"
+    },
+    "battle": {
+      "title": "sanctuary",
+      "original_filename": "DM DOKURO - sanctuary.mp3",
+      "file": "battle.mp3",
+      "size": 8356511,
+      "sha256": "d96fdd89163a4c45677c040af658ee3907190c0aeacf85399d4ee913dadff1f4"
+    },
+    "ravager": {
+      "title": "Open Frenzy",
+      "original_filename": "DM DOKURO - Open Frenzy.mp3",
+      "file": "ravager.mp3",
+      "size": 7959034,
+      "sha256": "dfc9009fc44f15786a5f087d04e2803f3049defe6a1506896d34cad3a4a81931"
+    },
+    "polter": {
+      "title": "Feral Amalgamation",
+      "original_filename": "DM DOKURO - Feral Amalgamation.mp3",
+      "file": "polter.mp3",
+      "size": 8397271,
+      "sha256": "5417ee11ded7549c7745b07285aa8a3b501d92ed77feff35f9decda94e7317d8"
+    },
+    "dog": {
+      "title": "Universal Collapse",
+      "original_filename": "DM DOKURO - Universal Collapse.mp3",
+      "file": "dog.mp3",
+      "size": 6908918,
+      "sha256": "b396693ed575c25afcf2fdaf2cc261bdd9b364ea407d9f06413ab378292caf87"
+    },
+    "calamitas": {
+      "title": "Stained, Brutal Calamity",
+      "original_filename": "DM DOKURO - Stained, Brutal Calamity（玷残之灾）.mp3",
+      "file": "calamitas.mp3",
+      "size": 29635752,
+      "sha256": "8d15aad9b3903a28797b554285f9a722acf2a0ea1ae3073eb218a609293c701f"
+    }
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "date": "2026-11-06",
+  "source_version": "0.38",
+  "version_code": 10,
+  "rules": {
+    "player_base_hp": 20,
+    "ordinary_enemy_hp": 25,
+    "boss_hp_multiplier": 2,
+    "boss_shared_health": "The encounter Boss card and enemy life bar use the same doubled health.",
+    "boss_damage": "Only actual loss of the unique enemy encounter Boss card changes the shared life bar. Direct owner damage is blocked.",
+    "boss_healing": "Enemy-owner healing delegates to the live encounter Boss. Damage prevention, healing and persistent unit life loss stay synchronized.",
+    "boss_pool": "One current Boss is shuffled with the initial regional pile. Exhausted-pile refill contains regional ordinary cards only.",
+    "retained_mechanics": [
+      "Boss card attacks and traits",
+      "regional 0/1/2 reinforcement patterns and forecast",
+      "common night erosion",
+      "Calamitas truce at 10 HP"
+    ],
+    "removed": [
+      "Run.resolve_boss periodic effects",
+      "Run.boss_intent periodic telegraphs",
+      "obsolete Catalog.BOSSES hp and rule fields"
+    ],
+    "player_card_definitions": "Unchanged by the enemy-only health multiplier"
+  },
+  "compatibility": {
+    "difficulty_version": 1,
+    "active_legacy_player": "new_max_hp=max(1, old_max_hp-16); new_hp=min(old_hp,new_max_hp), once only.",
+    "ended_legacy_player": "Historical current and maximum life retained.",
+    "ongoing_legacy_battle": "Saved health, draw order, forecast, units, identities and RNG retained. New encounter health rules apply at the next battle.",
+    "entity_schema": {
+      "boss_health_mode": "1 for new linked Boss encounters, 0 or absent for ordinary/legacy snapshots",
+      "boss_entity_uid": "0 while exactly one Boss remains undrawn; positive UID of its unique marked enemy or forecast unit after creation",
+      "boss_entity": "true only on the unique hostile encounter Boss"
+    },
+    "victory": "Dead Boss removed, shared health 0, UID retained in the completed snapshot.",
+    "truce": "Finishes the existing ending flow with the surviving Boss card and bar at their actual remaining health."
+  },
+  "implementation": {
+    "modules": [
+      "game/scripts/difficulty_rules.gd",
+      "game/scripts/run.gd",
+      "game/scripts/enemy_reinforcements.gd",
+      "game/scripts/save_validation.gd",
+      "game/scripts/combat_sequence.gd",
+      "game/scripts/catalog.gd",
+      "game/scripts/screens/battle_screen.gd",
+      "game/scripts/screens/battle_slot.gd",
+      "game/scripts/main.gd",
+      "game/scripts/changelog.gd"
+    ],
+    "review_fixes": [
+      "All normal-turn reinforcement factories use the encounter-aware enemy factory, including Bosses drawn after the opening wave.",
+      "Linked card and owner health changes count once in attack damage presentation.",
+      "Malformed Boss UID values are rejected before numeric conversion in ordinary and legacy modes.",
+      "Queued Boss healing cannot target a different unit occupying that forecast lane.",
+      "Boss death cannot be undone by a subsequent paladin heal drop.",
+      "The original 10-HP truce threshold is retained."
+    ]
+  },
+  "tests": {
+    "engine": "Godot 4.7.2 stable",
+    "primary_independent_groups": 22,
+    "total_checks": 81536,
+    "failures": 0,
+    "main_check_only": "passed",
+    "groups": [
+      {
+        "name": "combat_afflictions_test",
+        "checks": 48,
+        "failures": 0,
+        "exit_code": 0,
+        "script_error": false
+      },
+      {
+        "name": "difficulty_rules_test",
+        "checks": 193,
+        "failures": 0,
+        "exit_code": 0,
+        "script_error": false
+      },
+      {
+        "name": "save_validation_test",
+        "checks": 107,
+        "failures": 0,
+        "exit_code": 0,
+        "script_error": false
+      },
+      {
+        "name": "combat_traits_test",
+        "checks": 40,
+        "failures": 0,
+        "exit_code": 0,
+        "script_error": false
+      },
+      {
+        "name": "combat_vitals_trace_test",
+        "checks": 14,
+        "failures": 0,
+        "exit_code": 0,
+        "script_error": false
+      },
+      {
+        "name": "intent_test",
+        "checks": 8,
+        "failures": 0,
+        "exit_code": 0,
+        "script_error": false
+      },
+      {
+        "name": "battlefield_test",
+        "checks": 87,
+        "failures": 0,
+        "exit_code": 0,
+        "script_error": false
+      },
+      {
+        "name": "combat_playback_test",
+        "checks": 63,
+        "failures": 0,
+        "exit_code": 0,
+        "script_error": false
+      },
+      {
+        "name": "boss_forms_test",
+        "checks": 17,
+        "failures": 0,
+        "exit_code": 0,
+        "script_error": false
+      },
+      {
+        "name": "enemy_waves_test",
+        "checks": 113,
+        "failures": 0,
+        "exit_code": 0,
+        "script_error": false
+      },
+      {
+        "name": "enemy_waves_save_test",
+        "checks": 46,
+        "failures": 0,
+        "exit_code": 0,
+        "script_error": false
+      },
+      {
+        "name": "campaign_endings_test",
+        "checks": 172,
+        "failures": 0,
+        "exit_code": 0,
+        "script_error": false
+      },
+      {
+        "name": "expedition_test",
+        "checks": 75,
+        "failures": 0,
+        "exit_code": 0,
+        "script_error": false
+      },
+      {
+        "name": "rules_test",
+        "checks": 36,
+        "failures": 0,
+        "exit_code": 0,
+        "script_error": false
+      },
+      {
+        "name": "devil_contract_test",
+        "checks": 29,
+        "failures": 0,
+        "exit_code": 0,
+        "script_error": false
+      },
+      {
+        "name": "random_route_test",
+        "checks": 80082,
+        "failures": 0,
+        "exit_code": 0,
+        "script_error": false
+      },
+      {
+        "name": "battle_slot_style_test",
+        "checks": 13,
+        "failures": 0,
+        "exit_code": 0,
+        "script_error": false
+      },
+      {
+        "name": "battle_vitals_test",
+        "checks": 16,
+        "failures": 0,
+        "exit_code": 0,
+        "script_error": false
+      },
+      {
+        "name": "single_screen_test",
+        "checks": 141,
+        "failures": 0,
+        "exit_code": 0,
+        "script_error": false
+      },
+      {
+        "name": "revision031_ui_test",
+        "checks": 126,
+        "failures": 0,
+        "exit_code": 0,
+        "script_error": false
+      },
+      {
+        "name": "changelog_ui_test",
+        "checks": 71,
+        "failures": 0,
+        "exit_code": 0,
+        "script_error": false
+      },
+      {
+        "name": "touch_gestures_test",
+        "checks": 39,
+        "failures": 0,
+        "exit_code": 0,
+        "script_error": false
+      }
+    ],
+    "command_template": "tools/godot/Godot_v4.7.2-stable_win64_console.exe --headless --path game --script res://tests/{name}.gd",
+    "coverage": [
+      "Eight regional Boss openings and 25-HP ordinary encounters",
+      "Shared damage, armor, Bloodline protection, loss-over-time, healing and death",
+      "Flying and empty-lane direct attacks and Pressure blocked against the owner",
+      "Rage damages Boss via sweep only, without additional owner damage",
+      "Blocked Boss forecast identities and save/load",
+      "Initial-pile uniqueness and ordinary-only refill",
+      "Malformed mode/UID rejection and atomic load failure",
+      "One-time legacy life migration and intact old battle semantics",
+      "Death before Boss is drawn and completed-Boss saves",
+      "Real multi-region turns through Calamitas and the original truce ending",
+      "Existing campaign rewards, route progress, combat playback and Viewport input"
+    ],
+    "diagnostics": "Pre-existing Windows CA-store warning. combat_traits_test deliberately exercises and reports UID exhaustion. No SCRIPT ERROR occurred."
+  },
+  "visual": {
+    "directory": "docs/visual-review/difficulty",
+    "captures": 5,
+    "primary_personal_review": "All five final GPU captures viewed.",
+    "renderer": "NVIDIA GeForce RTX 4060 Laptop GPU / OpenGL compatibility",
+    "execution": "Hidden launch, minimized and unfocusable root, isolated SubViewport and QA save.",
+    "viewports": [
+      [
+        720,
+        1280
+      ],
+      [
+        720,
+        1610
+      ]
+    ],
+    "text_scales": [
+      1,
+      1.25
+    ],
+    "lanes": [
+      4,
+      5
+    ],
+    "notes": "Layout captures include explicit art/UI fixtures. Gameplay lifecycle and transaction claims are verified by the separate normal-entry tests.",
+    "files": [
+      {
+        "file": "docs/visual-review/difficulty/boss-entity-4lane-long-large.png",
+        "size": [
+          720,
+          1610
+        ],
+        "sha256": "29ad0c33097cd638da0b63057431d2b48994c24e72e233830d15a8e835eb8b24"
+      },
+      {
+        "file": "docs/visual-review/difficulty/boss-entity-5lane-desert.png",
+        "size": [
+          720,
+          1280
+        ],
+        "sha256": "fc17865af9a1d08222fa1bf5ae1188cb138352d677dc9c21041108ba4a94ce5e"
+      },
+      {
+        "file": "docs/visual-review/difficulty/high-contrast-4lane-underworld.png",
+        "size": [
+          720,
+          1280
+        ],
+        "sha256": "b28a30e7064c7b671f58fb9be697baa3f41ea2524dffd7a6511758eff86818ee"
+      },
+      {
+        "file": "docs/visual-review/difficulty/normal-4lane-long-large-corruption.png",
+        "size": [
+          720,
+          1610
+        ],
+        "sha256": "b31fa428b51e2b702b6c03adb7ff33d2374d12eadb2ecb74124ada4097c1093d"
+      },
+      {
+        "file": "docs/visual-review/difficulty/normal-4lane-standard-desert.png",
+        "size": [
+          720,
+          1280
+        ],
+        "sha256": "8716033c424e96c9e84efd7133742145007eeabf8506d636b9113473b4f287a3"
+      }
+    ]
+  },
+  "cleanup": {
+    "temporary_render_logs": "removed",
+    "temporary_test_diagnostics": "removed",
+    "workspace_tmp_log_scan": "no matching files found",
+    "retained": [
+      "formal tests",
+      "final GPU evidence",
+      "original assets",
+      "player saves",
+      "music",
+      "signing key"
+    ]
+  },
+  "delivery": {
+    "kind": "source_only",
+    "apk_exported_this_batch": false,
+    "android_device_tested": false,
+    "existing_apk_sha256": "67ddee4b411967fca88e295c01783ff3ee162fba3d01f4128b2e515b53c284d4"
+  }
+}

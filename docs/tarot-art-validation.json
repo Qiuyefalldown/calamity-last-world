@@ -1,0 +1,228 @@
+{
+  "date": "2026-11-05",
+  "source_version": "0.38",
+  "version_code": 10,
+  "scope": "塔罗卡面、塔罗牌背、普通卡背、只读图鉴与卡包预览、官方卡包价格",
+  "art": {
+    "assets": 24,
+    "fronts": 22,
+    "backs": 2,
+    "generation": "built-in image_gen",
+    "reference": "1909 Rider-Waite-Smith traditional imagery",
+    "retouch": "NEAREST native pixel scale, fixed 40-color palette, stepped frames, bitmap Roman numerals, binary-mask Chinese titles, rotationally symmetric backs",
+    "manifest": "art-source/tarot-2026-11-05/manifest.json",
+    "finish_report": "docs/visual-review/tarot/finish-report.json",
+    "per_asset_visual_review": "docs/visual-review/tarot/primary-visual-review.json",
+    "all_assets_reviewed_rounds": 3,
+    "archive": "docs/visual-review/tarot/tarot-cards.zip",
+    "archive_sha256": "5808d1c610455ca72e3a026c95fecf47b2aaf7fb23af9d32d4cb44c966530058"
+  },
+  "runtime": {
+    "tarot": "gallery_and_pack_preview_only",
+    "tarot_gameplay_pool_entries": 0,
+    "tarot_pack_preview_price": 12,
+    "official_playable_packs": 12,
+    "official_pack_price": 6,
+    "ordinary_back_usage": "revealed from behind packet during the existing tear animation",
+    "texture_filter": "nearest",
+    "successful_texture_loads_cached": true
+  },
+  "tests": {
+    "engine": "Godot 4.7.2 stable",
+    "primary_independent_groups": 9,
+    "total_checks": 1316,
+    "failures": 0,
+    "main_check_only": "passed",
+    "command_template": "tools/godot/Godot_v4.7.2-stable_win64_console.exe --headless --path game --script res://tests/{test}.gd",
+    "groups": [
+      {
+        "test": "card_packs_test",
+        "checks": 102,
+        "failures": 0
+      },
+      {
+        "test": "tarot_gallery_ui_test",
+        "checks": 87,
+        "failures": 0
+      },
+      {
+        "test": "pack_ui_test",
+        "checks": 73,
+        "failures": 0
+      },
+      {
+        "test": "changelog_ui_test",
+        "checks": 66,
+        "failures": 0
+      },
+      {
+        "test": "gallery_lore_test",
+        "checks": 758,
+        "failures": 0
+      },
+      {
+        "test": "pack_cover_art_test",
+        "checks": 27,
+        "failures": 0
+      },
+      {
+        "test": "shop_refresh_test",
+        "checks": 31,
+        "failures": 0
+      },
+      {
+        "test": "card_gallery_data_test",
+        "checks": 157,
+        "failures": 0
+      },
+      {
+        "test": "content_mods_test",
+        "checks": 15,
+        "failures": 0
+      }
+    ],
+    "coverage": [
+      "22 front textures and 2 backs at authored size",
+      "real Viewport navigation and World selection",
+      "front/back flip",
+      "preview ore/deck invariance and paid-purchase rejection",
+      "new 6-ore transaction and insufficient funds",
+      "historical 12-ore paid snapshot preserves candidates and balance on load/claim",
+      "legacy shop shelves retained",
+      "pack touch tearing remains presentation-only",
+      "existing lore, gallery metadata, content mods and changelog"
+    ],
+    "environment_diagnostic": "Godot reported the pre-existing Windows root certificate store warning. No GDScript errors were observed in the passing suite."
+  },
+  "visual_capture": {
+    "renderer": "isolated minimized unfocusable GPU SubViewport",
+    "viewports": [
+      [
+        720,
+        1280
+      ],
+      [
+        720,
+        1610
+      ]
+    ],
+    "text_scales": [
+      1.0,
+      1.25
+    ],
+    "files": [
+      {
+        "file": "docs/visual-review/tarot/game-integration/long-large-text-card-backs.png",
+        "size": [
+          720,
+          1610
+        ],
+        "sha256": "b66ed59940e3282327226bcb0d46e9acfd257c748102e94ba2a18f20cbd3cd28",
+        "primary_visual_review": "passed"
+      },
+      {
+        "file": "docs/visual-review/tarot/game-integration/long-large-text-pack-directory.png",
+        "size": [
+          720,
+          1610
+        ],
+        "sha256": "0c65e125cfdf4f4d1542c96758ed18a60c1e4d503881b07e537d4ec5357b4e91",
+        "primary_visual_review": "passed"
+      },
+      {
+        "file": "docs/visual-review/tarot/game-integration/long-large-text-tarot-cards.png",
+        "size": [
+          720,
+          1610
+        ],
+        "sha256": "57a2c1ddec0daecd93eff9611ea7bdbea00c3a73ed0b92475672268afec38e89",
+        "primary_visual_review": "passed"
+      },
+      {
+        "file": "docs/visual-review/tarot/game-integration/standard-card-backs.png",
+        "size": [
+          720,
+          1280
+        ],
+        "sha256": "f6f14a6ea28526cc48af32b241637b950baedc269d459db0a95f739d822c385f",
+        "primary_visual_review": "passed"
+      },
+      {
+        "file": "docs/visual-review/tarot/game-integration/standard-pack-directory.png",
+        "size": [
+          720,
+          1280
+        ],
+        "sha256": "bc211f7a127f30e7efb79ba2abb29f9038deb5b2b3b638d3102275473af2ceb8",
+        "primary_visual_review": "passed"
+      },
+      {
+        "file": "docs/visual-review/tarot/game-integration/standard-pack-sealed.png",
+        "size": [
+          720,
+          1280
+        ],
+        "sha256": "3e2987517b70317b77175575e9df7978ede8de60d46b38e85f1cdd8a6466ecbb",
+        "primary_visual_review": "passed"
+      },
+      {
+        "file": "docs/visual-review/tarot/game-integration/standard-pack-torn-card-back.png",
+        "size": [
+          720,
+          1280
+        ],
+        "sha256": "ff605ce4ffd33d0df7bb7c48cdc37df364a5651c2d591cec2250f6a5ffb5b2bc",
+        "primary_visual_review": "passed"
+      },
+      {
+        "file": "docs/visual-review/tarot/game-integration/standard-series-pack-sealed.png",
+        "size": [
+          720,
+          1280
+        ],
+        "sha256": "22d403d289f01287f89e843eb56dec807378dd933f1d9c0e6107c9dc52f1dce1",
+        "primary_visual_review": "passed"
+      },
+      {
+        "file": "docs/visual-review/tarot/game-integration/standard-series-pack-torn-card-back.png",
+        "size": [
+          720,
+          1280
+        ],
+        "sha256": "46e2504e13f13e34269f3b8b58c3f08e659abf6a42a87c25326c68fd4e2e36f3",
+        "primary_visual_review": "passed"
+      },
+      {
+        "file": "docs/visual-review/tarot/game-integration/standard-tarot-cards.png",
+        "size": [
+          720,
+          1280
+        ],
+        "sha256": "f517db47af4ac226549ecc16a1395a2a018dc75e0947440463dce0149fd82cec",
+        "primary_visual_review": "passed"
+      }
+    ],
+    "notes": [
+      "Selected pack details have their own heading and navigation, avoiding duplicate gallery chrome.",
+      "The series-pack screenshots reuse the paid-pack view and change only its displayed cover to visually check the preserved slime artwork."
+    ]
+  },
+  "cleanup": {
+    "removed": [
+      "retouch-comparison draft directory",
+      "tools/__pycache__/build_tarot_art.cpython-312.pyc"
+    ],
+    "preserved": [
+      "original AI PNGs and exact prompts",
+      "final native PNGs and review evidence",
+      "formal tests and isolated screenshot script",
+      "player saves, original sprites, music and signing key"
+    ]
+  },
+  "delivery": {
+    "kind": "source_and_assets",
+    "apk_exported_this_batch": false,
+    "existing_apk_sha256": "67ddee4b411967fca88e295c01783ff3ee162fba3d01f4128b2e515b53c284d4",
+    "android_device_tested": false
+  }
+}

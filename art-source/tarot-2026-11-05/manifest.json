@@ -1,0 +1,210 @@
+{
+  "date": "2026-11-05",
+  "generator": "built-in image_gen",
+  "reference": "Traditional 1909 Rider-Waite-Smith major-arcana iconography",
+  "status": "gallery_and_pack_preview",
+  "native_size": [
+    96,
+    160
+  ],
+  "cards": [
+    {
+      "id": "tarot_fool",
+      "name": "愚者",
+      "number": 0,
+      "roman": "0",
+      "source": "art-source/tarot-2026-11-05/raw/tarot_fool.png",
+      "prompt": "Use case: stylized-concept. Asset type: illustration for a collectible pixel-art tarot card in a Terraria-inspired dark fantasy card game. Refer to the traditional 1909 Rider-Waite-Smith major-arcana composition and its familiar symbolic objects, reinterpreted as original small-scale 16-bit game pixel art. Portrait 2:3 composition, straight-on flat illustration. Render as an 80 by 120 logical-pixel scene enlarged with nearest-neighbor: chunky square pixels, confident one-pixel ink outlines, simple readable silhouettes, about 24-32 flat colors, two or three-tone shading, large clean color clusters. Warm parchment cream, ochre gold, brick red, muted sage, dusty blue, deep indigo ink. Clear shapes readable on a phone. Full composition fills canvas edge to edge, retain a little breathing space around subjects. No outer card frame, no lettering, no numerals, no title, no watermark. No painterly texture, gradients, bloom, smooth curves, modern digital painting, isometric view or busy micro-detail. Card: THE FOOL, arcana 0. A young adult traveler in a patterned tunic with a small bundle tied to a staff over one shoulder stands at the very edge of a pale rocky cliff. Head turned up toward a bright sun, one small white flower held out. A little white dog leaps beside the traveler's feet. Distant blue angular mountain peaks, open pale yellow sky. Cheerful fearless beginning against the ominous precipice. One traveler, one small dog, staff bundle, white flower, sun and cliff are all clearly visible. The traveler silhouette is about half the image height, not a detailed portrait."
+    },
+    {
+      "id": "tarot_magician",
+      "name": "魔术师",
+      "number": 1,
+      "roman": "I",
+      "source": "art-source/tarot-2026-11-05/raw/tarot_magician.png",
+      "prompt": "Use case: stylized-concept. Asset type: illustration for a collectible pixel-art tarot card in a Terraria-inspired dark fantasy card game. Refer to the traditional 1909 Rider-Waite-Smith major-arcana composition and its familiar symbolic objects, reinterpreted as original small-scale 16-bit game pixel art. Portrait 2:3 composition, straight-on flat illustration. Render as an 80 by 120 logical-pixel scene enlarged with nearest-neighbor: chunky square pixels, confident one-pixel ink outlines, simple readable silhouettes, about 24-32 flat colors, two or three-tone shading, large clean color clusters. Warm parchment cream, ochre gold, brick red, muted sage, dusty blue, deep indigo ink. Clear shapes readable on a phone. Full composition fills canvas edge to edge, retain a little breathing space around subjects. No outer card frame, no lettering, no numerals, no title, no watermark. No painterly texture, gradients, bloom, smooth curves, modern digital painting, isometric view or busy micro-detail. Card subject: The Magician: a standing adult in a red robe and cream tunic, one wand raised toward the sky and the other hand pointing to earth, simple infinity symbol overhead. A small altar table holds exactly four large symbolic objects: cup, coin, sword and wooden wand. Red flowers and green leaves at ground level, warm pale sky."
+    },
+    {
+      "id": "tarot_high_priestess",
+      "name": "女祭司",
+      "number": 2,
+      "roman": "II",
+      "source": "art-source/tarot-2026-11-05/raw/tarot_high_priestess.png",
+      "prompt": "Use case: stylized-concept. Asset type: illustration for a collectible pixel-art tarot card in a Terraria-inspired dark fantasy card game. Refer to the traditional 1909 Rider-Waite-Smith major-arcana composition and its familiar symbolic objects, reinterpreted as original small-scale 16-bit game pixel art. Portrait 2:3 composition, straight-on flat illustration. Render as an 80 by 120 logical-pixel scene enlarged with nearest-neighbor: chunky square pixels, confident one-pixel ink outlines, simple readable silhouettes, about 24-32 flat colors, two or three-tone shading, large clean color clusters. Warm parchment cream, ochre gold, brick red, muted sage, dusty blue, deep indigo ink. Clear shapes readable on a phone. Full composition fills canvas edge to edge, retain a little breathing space around subjects. No outer card frame, no lettering, no numerals, no title, no watermark. No painterly texture, gradients, bloom, smooth curves, modern digital painting, isometric view or busy micro-detail. Card subject: The High Priestess: a seated adult priestess in layered blue robes between a dark pillar and a pale pillar, crescent moon at her feet, a rolled scroll held in her lap, a veil decorated with simple pomegranates behind. Calm frontal symmetry, deep indigo and ivory, no letters on pillars or scroll."
+    },
+    {
+      "id": "tarot_empress",
+      "name": "女皇",
+      "number": 3,
+      "roman": "III",
+      "source": "art-source/tarot-2026-11-05/raw/tarot_empress.png",
+      "prompt": "Use case: stylized-concept. Asset type: illustration for a collectible pixel-art tarot card in a Terraria-inspired dark fantasy card game. Refer to the traditional 1909 Rider-Waite-Smith major-arcana composition and its familiar symbolic objects, reinterpreted as original small-scale 16-bit game pixel art. Portrait 2:3 composition, straight-on flat illustration. Render as an 80 by 120 logical-pixel scene enlarged with nearest-neighbor: chunky square pixels, confident one-pixel ink outlines, simple readable silhouettes, about 24-32 flat colors, two or three-tone shading, large clean color clusters. Warm parchment cream, ochre gold, brick red, muted sage, dusty blue, deep indigo ink. Clear shapes readable on a phone. Full composition fills canvas edge to edge, retain a little breathing space around subjects. No outer card frame, no lettering, no numerals, no title, no watermark. No painterly texture, gradients, bloom, smooth curves, modern digital painting, isometric view or busy micro-detail. Card subject: The Empress: a crowned adult woman in a cream and red robe sits on a cushioned throne amid ripe golden wheat and a green woodland, small heart-shaped shield with simple Venus glyph beside the throne, crown of small stars, a river winding behind. Fertile, abundant, clear chunky forms."
+    },
+    {
+      "id": "tarot_emperor",
+      "name": "皇帝",
+      "number": 4,
+      "roman": "IV",
+      "source": "art-source/tarot-2026-11-05/raw/tarot_emperor.png",
+      "prompt": "Use case: stylized-concept. Asset type: illustration for a collectible pixel-art tarot card in a Terraria-inspired dark fantasy card game. Refer to the traditional 1909 Rider-Waite-Smith major-arcana composition and its familiar symbolic objects, reinterpreted as original small-scale 16-bit game pixel art. Portrait 2:3 composition, straight-on flat illustration. Render as an 80 by 120 logical-pixel scene enlarged with nearest-neighbor: chunky square pixels, confident one-pixel ink outlines, simple readable silhouettes, about 24-32 flat colors, two or three-tone shading, large clean color clusters. Warm parchment cream, ochre gold, brick red, muted sage, dusty blue, deep indigo ink. Clear shapes readable on a phone. Full composition fills canvas edge to edge, retain a little breathing space around subjects. No outer card frame, no lettering, no numerals, no title, no watermark. No painterly texture, gradients, bloom, smooth curves, modern digital painting, isometric view or busy micro-detail. Card subject: The Emperor: a stern bearded adult ruler in red robe and simple armor sits frontally on a large gray stone throne with ram-head armrests. Holds a small orb and upright scepter, angular ochre mountains behind, warm dusty sky. Broad powerful silhouette, geometric stone shapes."
+    },
+    {
+      "id": "tarot_hierophant",
+      "name": "教皇",
+      "number": 5,
+      "roman": "V",
+      "source": "art-source/tarot-2026-11-05/raw/tarot_hierophant.png",
+      "prompt": "Use case: stylized-concept. Asset type: illustration for a collectible pixel-art tarot card in a Terraria-inspired dark fantasy card game. Refer to the traditional 1909 Rider-Waite-Smith major-arcana composition and its familiar symbolic objects, reinterpreted as original small-scale 16-bit game pixel art. Portrait 2:3 composition, straight-on flat illustration. Render as an 80 by 120 logical-pixel scene enlarged with nearest-neighbor: chunky square pixels, confident one-pixel ink outlines, simple readable silhouettes, about 24-32 flat colors, two or three-tone shading, large clean color clusters. Warm parchment cream, ochre gold, brick red, muted sage, dusty blue, deep indigo ink. Clear shapes readable on a phone. Full composition fills canvas edge to edge, retain a little breathing space around subjects. No outer card frame, no lettering, no numerals, no title, no watermark. No painterly texture, gradients, bloom, smooth curves, modern digital painting, isometric view or busy micro-detail. Card subject: The Hierophant: a solemn adult spiritual teacher in red and ivory robes on a stone seat between two pillars, triple crown, one hand raised in blessing and an upright triple-cross staff. Two small robed adult acolytes kneel below, a pair of crossed golden keys in foreground. Clear symbolic arrangement."
+    },
+    {
+      "id": "tarot_lovers",
+      "name": "恋人",
+      "number": 6,
+      "roman": "VI",
+      "source": "art-source/tarot-2026-11-05/raw/tarot_lovers.png",
+      "prompt": "Use case: stylized-concept. Asset type: illustration for a collectible pixel-art tarot card in a Terraria-inspired dark fantasy card game. Refer to the traditional 1909 Rider-Waite-Smith major-arcana composition and its familiar symbolic objects, reinterpreted as original small-scale 16-bit game pixel art. Portrait 2:3 composition, straight-on flat illustration. Render as an 80 by 120 logical-pixel scene enlarged with nearest-neighbor: chunky square pixels, confident one-pixel ink outlines, simple readable silhouettes, about 24-32 flat colors, two or three-tone shading, large clean color clusters. Warm parchment cream, ochre gold, brick red, muted sage, dusty blue, deep indigo ink. Clear shapes readable on a phone. Full composition fills canvas edge to edge, retain a little breathing space around subjects. No outer card frame, no lettering, no numerals, no title, no watermark. No painterly texture, gradients, bloom, smooth curves, modern digital painting, isometric view or busy micro-detail. Card subject: The Lovers: two adult human figures in simple classical tunics stand on either side of a small green valley facing each other beneath a large red-winged angel, golden sun behind angel, central distant mountain. One leafy fruit tree and one flame-tipped tree frame the pair. Sacred connection and choice, calm front-facing tarot composition."
+    },
+    {
+      "id": "tarot_chariot",
+      "name": "战车",
+      "number": 7,
+      "roman": "VII",
+      "source": "art-source/tarot-2026-11-05/raw/tarot_chariot.png",
+      "prompt": "Use case: stylized-concept. Asset type: illustration for a collectible pixel-art tarot card in a Terraria-inspired dark fantasy card game. Refer to the traditional 1909 Rider-Waite-Smith major-arcana composition and its familiar symbolic objects, reinterpreted as original small-scale 16-bit game pixel art. Portrait 2:3 composition, straight-on flat illustration. Render as an 80 by 120 logical-pixel scene enlarged with nearest-neighbor: chunky square pixels, confident one-pixel ink outlines, simple readable silhouettes, about 24-32 flat colors, two or three-tone shading, large clean color clusters. Warm parchment cream, ochre gold, brick red, muted sage, dusty blue, deep indigo ink. Clear shapes readable on a phone. Full composition fills canvas edge to edge, retain a little breathing space around subjects. No outer card frame, no lettering, no numerals, no title, no watermark. No painterly texture, gradients, bloom, smooth curves, modern digital painting, isometric view or busy micro-detail. Card subject: The Chariot: an armored adult charioteer with a small starry blue canopy overhead drives a squared stone chariot. One black and one ivory sphinx sit side by side in the foreground, a small city wall behind. Upright confident figure, gold and indigo, no lettering or numerals."
+    },
+    {
+      "id": "tarot_strength",
+      "name": "力量",
+      "number": 8,
+      "roman": "VIII",
+      "source": "art-source/tarot-2026-11-05/raw/tarot_strength.png",
+      "prompt": "Use case: stylized-concept. Asset type: illustration for a collectible pixel-art tarot card in a Terraria-inspired dark fantasy card game. Refer to the traditional 1909 Rider-Waite-Smith major-arcana composition and its familiar symbolic objects, reinterpreted as original small-scale 16-bit game pixel art. Portrait 2:3 composition, straight-on flat illustration. Render as an 80 by 120 logical-pixel scene enlarged with nearest-neighbor: chunky square pixels, confident one-pixel ink outlines, simple readable silhouettes, about 24-32 flat colors, two or three-tone shading, large clean color clusters. Warm parchment cream, ochre gold, brick red, muted sage, dusty blue, deep indigo ink. Clear shapes readable on a phone. Full composition fills canvas edge to edge, retain a little breathing space around subjects. No outer card frame, no lettering, no numerals, no title, no watermark. No painterly texture, gradients, bloom, smooth curves, modern digital painting, isometric view or busy micro-detail. Card subject: Strength: a serene adult woman in ivory robes with a garland gently holds the jaws of a large golden lion. A simple infinity symbol floats above her head, green rolling ground, a blue mountain and soft pale yellow sky behind. Gentle control, both figures full body, clean silhouettes."
+    },
+    {
+      "id": "tarot_hermit",
+      "name": "隐者",
+      "number": 9,
+      "roman": "IX",
+      "source": "art-source/tarot-2026-11-05/raw/tarot_hermit.png",
+      "prompt": "Use case: stylized-concept. Asset type: illustration for a collectible pixel-art tarot card in a Terraria-inspired dark fantasy card game. Refer to the traditional 1909 Rider-Waite-Smith major-arcana composition and its familiar symbolic objects, reinterpreted as original small-scale 16-bit game pixel art. Portrait 2:3 composition, straight-on flat illustration. Render as an 80 by 120 logical-pixel scene enlarged with nearest-neighbor: chunky square pixels, confident one-pixel ink outlines, simple readable silhouettes, about 24-32 flat colors, two or three-tone shading, large clean color clusters. Warm parchment cream, ochre gold, brick red, muted sage, dusty blue, deep indigo ink. Clear shapes readable on a phone. Full composition fills canvas edge to edge, retain a little breathing space around subjects. No outer card frame, no lettering, no numerals, no title, no watermark. No painterly texture, gradients, bloom, smooth curves, modern digital painting, isometric view or busy micro-detail. Card subject: The Hermit: an elderly hooded traveler in gray-blue cloak stands alone on a snow-covered rocky peak, raising a square lantern containing one six-pointed golden star, a long staff held in the other hand. Deep indigo twilight, austere spacious scene, clearly visible hands, lantern and staff."
+    },
+    {
+      "id": "tarot_wheel",
+      "name": "命运之轮",
+      "number": 10,
+      "roman": "X",
+      "source": "art-source/tarot-2026-11-05/raw/tarot_wheel.png",
+      "prompt": "Use case: stylized-concept. Asset type: illustration for a collectible pixel-art tarot card in a Terraria-inspired dark fantasy card game. Refer to the traditional 1909 Rider-Waite-Smith major-arcana composition and its familiar symbolic objects, reinterpreted as original small-scale 16-bit game pixel art. Portrait 2:3 composition, straight-on flat illustration. Render as an 80 by 120 logical-pixel scene enlarged with nearest-neighbor: chunky square pixels, confident one-pixel ink outlines, simple readable silhouettes, about 24-32 flat colors, two or three-tone shading, large clean color clusters. Warm parchment cream, ochre gold, brick red, muted sage, dusty blue, deep indigo ink. Clear shapes readable on a phone. Full composition fills canvas edge to edge, retain a little breathing space around subjects. No outer card frame, no lettering, no numerals, no title, no watermark. No painterly texture, gradients, bloom, smooth curves, modern digital painting, isometric view or busy micro-detail. Card subject: Wheel of Fortune: one large golden eight-spoked wheel floats in the sky among chunky cream clouds. Four small winged guardian emblems at the corners: an angel, eagle, lion and bull, each with a simple closed book. A small sphinx sits atop the wheel, red creature rises on one side and a serpent descends on the other. Pure symbols, no alphabetic inscriptions."
+    },
+    {
+      "id": "tarot_justice",
+      "name": "正义",
+      "number": 11,
+      "roman": "XI",
+      "source": "art-source/tarot-2026-11-05/raw/tarot_justice.png",
+      "prompt": "Use case: stylized-concept. Asset type: illustration for a collectible pixel-art tarot card in a Terraria-inspired dark fantasy card game. Refer to the traditional 1909 Rider-Waite-Smith major-arcana composition and its familiar symbolic objects, reinterpreted as original small-scale 16-bit game pixel art. Portrait 2:3 composition, straight-on flat illustration. Render as an 80 by 120 logical-pixel scene enlarged with nearest-neighbor: chunky square pixels, confident one-pixel ink outlines, simple readable silhouettes, about 24-32 flat colors, two or three-tone shading, large clean color clusters. Warm parchment cream, ochre gold, brick red, muted sage, dusty blue, deep indigo ink. Clear shapes readable on a phone. Full composition fills canvas edge to edge, retain a little breathing space around subjects. No outer card frame, no lettering, no numerals, no title, no watermark. No painterly texture, gradients, bloom, smooth curves, modern digital painting, isometric view or busy micro-detail. Card subject: Justice: a crowned adult judge in red robes sits frontally between two gray stone pillars. Holds a perfectly upright sword and a balanced golden scale. Purple curtain behind, pale stone dais beneath, strict bilateral composition and very readable sword and scale silhouettes."
+    },
+    {
+      "id": "tarot_hanged_man",
+      "name": "倒吊人",
+      "number": 12,
+      "roman": "XII",
+      "source": "art-source/tarot-2026-11-05/raw/tarot_hanged_man.png",
+      "prompt": "Use case: stylized-concept. Asset type: illustration for a collectible pixel-art tarot card in a Terraria-inspired dark fantasy card game. Refer to the traditional 1909 Rider-Waite-Smith major-arcana composition and its familiar symbolic objects, reinterpreted as original small-scale 16-bit game pixel art. Portrait 2:3 composition, straight-on flat illustration. Render as an 80 by 120 logical-pixel scene enlarged with nearest-neighbor: chunky square pixels, confident one-pixel ink outlines, simple readable silhouettes, about 24-32 flat colors, two or three-tone shading, large clean color clusters. Warm parchment cream, ochre gold, brick red, muted sage, dusty blue, deep indigo ink. Clear shapes readable on a phone. Full composition fills canvas edge to edge, retain a little breathing space around subjects. No outer card frame, no lettering, no numerals, no title, no watermark. No painterly texture, gradients, bloom, smooth curves, modern digital painting, isometric view or busy micro-detail. Arcana XII, a tranquil symbolic meditation scene. An adult traveler in a blue tunic and red leggings levitates upside down in open air inside an oval of soft golden light, one leg gracefully bent across the other, hands peacefully folded over the chest. A small gold halo surrounds the head. A leafy T-shaped wooden trellis stands in the background, with pale cream sky and a green ground below. Clearly magical weightless suspension, calm face, full-body readable inverted pose."
+    },
+    {
+      "id": "tarot_death",
+      "name": "死神",
+      "number": 13,
+      "roman": "XIII",
+      "source": "art-source/tarot-2026-11-05/raw/tarot_death.png",
+      "prompt": "Use case: stylized-concept. Asset type: illustration for a collectible pixel-art tarot card in a Terraria-inspired dark fantasy card game. Refer to the traditional 1909 Rider-Waite-Smith major-arcana composition and its familiar symbolic objects, reinterpreted as original small-scale 16-bit game pixel art. Portrait 2:3 composition, straight-on flat illustration. Render as an 80 by 120 logical-pixel scene enlarged with nearest-neighbor: chunky square pixels, confident one-pixel ink outlines, simple readable silhouettes, about 24-32 flat colors, two or three-tone shading, large clean color clusters. Warm parchment cream, ochre gold, brick red, muted sage, dusty blue, deep indigo ink. Clear shapes readable on a phone. Full composition fills canvas edge to edge, retain a little breathing space around subjects. No outer card frame, no lettering, no numerals, no title, no watermark. No painterly texture, gradients, bloom, smooth curves, modern digital painting, isometric view or busy micro-detail. Card subject: Death: an armored skeleton knight rides a pale white horse carrying a tall black banner with one large white five-petalled rose. A low crimson sun rises between two distant stone towers, dark earth and blue river beneath. Solemn transformation, strong horse-and-rider silhouette, no gore."
+    },
+    {
+      "id": "tarot_temperance",
+      "name": "节制",
+      "number": 14,
+      "roman": "XIV",
+      "source": "art-source/tarot-2026-11-05/raw/tarot_temperance.png",
+      "prompt": "Use case: stylized-concept. Asset type: illustration for a collectible pixel-art tarot card in a Terraria-inspired dark fantasy card game. Refer to the traditional 1909 Rider-Waite-Smith major-arcana composition and its familiar symbolic objects, reinterpreted as original small-scale 16-bit game pixel art. Portrait 2:3 composition, straight-on flat illustration. Render as an 80 by 120 logical-pixel scene enlarged with nearest-neighbor: chunky square pixels, confident one-pixel ink outlines, simple readable silhouettes, about 24-32 flat colors, two or three-tone shading, large clean color clusters. Warm parchment cream, ochre gold, brick red, muted sage, dusty blue, deep indigo ink. Clear shapes readable on a phone. Full composition fills canvas edge to edge, retain a little breathing space around subjects. No outer card frame, no lettering, no numerals, no title, no watermark. No painterly texture, gradients, bloom, smooth curves, modern digital painting, isometric view or busy micro-detail. Card subject: Temperance: an adult red-winged angel in ivory robe stands with one foot on land and one in a blue stream, carefully pouring water between two large golden cups. A narrow path leads toward a distant golden dawn, reeds and green ground below. Balanced and serene, flowing water represented by a single clean stepped pixel stream."
+    },
+    {
+      "id": "tarot_devil",
+      "name": "恶魔",
+      "number": 15,
+      "roman": "XV",
+      "source": "art-source/tarot-2026-11-05/raw/tarot_devil.png",
+      "prompt": "Use case: stylized-concept. Asset type: illustration for a collectible pixel-art tarot card in a Terraria-inspired dark fantasy card game. Refer to the traditional 1909 Rider-Waite-Smith major-arcana composition and its familiar symbolic objects, reinterpreted as original small-scale 16-bit game pixel art. Portrait 2:3 composition, straight-on flat illustration. Render as an 80 by 120 logical-pixel scene enlarged with nearest-neighbor: chunky square pixels, confident one-pixel ink outlines, simple readable silhouettes, about 24-32 flat colors, two or three-tone shading, large clean color clusters. Warm parchment cream, ochre gold, brick red, muted sage, dusty blue, deep indigo ink. Clear shapes readable on a phone. Full composition fills canvas edge to edge, retain a little breathing space around subjects. No outer card frame, no lettering, no numerals, no title, no watermark. No painterly texture, gradients, bloom, smooth curves, modern digital painting, isometric view or busy micro-detail. Card: THE DEVIL, arcana XV. A mythic horned bat-winged goat-headed figure sits on a dark stone pedestal beneath an inverted golden star. Two adult figures wearing simple red and ivory tunics stand below, each holding the end of a loose golden chain that rests in curves on the ground before the pedestal. One lowered torch and a small flame, deep indigo cave with brick-red and ochre accents. Archetypal temptation and a voluntary pact, stylized solemn tarot composition."
+    },
+    {
+      "id": "tarot_tower",
+      "name": "高塔",
+      "number": 16,
+      "roman": "XVI",
+      "source": "art-source/tarot-2026-11-05/raw/tarot_tower.png",
+      "prompt": "Use case: stylized-concept. Asset type: illustration for a collectible pixel-art tarot card in a Terraria-inspired dark fantasy card game. Refer to the traditional 1909 Rider-Waite-Smith major-arcana composition and its familiar symbolic objects, reinterpreted as original small-scale 16-bit game pixel art. Portrait 2:3 composition, straight-on flat illustration. Render as an 80 by 120 logical-pixel scene enlarged with nearest-neighbor: chunky square pixels, confident one-pixel ink outlines, simple readable silhouettes, about 24-32 flat colors, two or three-tone shading, large clean color clusters. Warm parchment cream, ochre gold, brick red, muted sage, dusty blue, deep indigo ink. Clear shapes readable on a phone. Full composition fills canvas edge to edge, retain a little breathing space around subjects. No outer card frame, no lettering, no numerals, no title, no watermark. No painterly texture, gradients, bloom, smooth curves, modern digital painting, isometric view or busy micro-detail. Card subject: The Tower: one tall gray stone tower on a steep dark rocky summit is struck by a jagged yellow lightning bolt. A small gold crown flies off the broken top, red-orange flames burst from two windows, two tiny fully clothed human silhouettes fall away on opposite sides. Indigo storm sky, several simple glowing sparks, dramatic but non-graphic."
+    },
+    {
+      "id": "tarot_star",
+      "name": "星星",
+      "number": 17,
+      "roman": "XVII",
+      "source": "art-source/tarot-2026-11-05/raw/tarot_star.png",
+      "prompt": "Use case: stylized-concept. Asset type: illustration for a collectible pixel-art tarot card in a Terraria-inspired dark fantasy card game. Refer to the traditional 1909 Rider-Waite-Smith major-arcana composition and its familiar symbolic objects, reinterpreted as original small-scale 16-bit game pixel art. Portrait 2:3 composition, straight-on flat illustration. Render as an 80 by 120 logical-pixel scene enlarged with nearest-neighbor: chunky square pixels, confident one-pixel ink outlines, simple readable silhouettes, about 24-32 flat colors, two or three-tone shading, large clean color clusters. Warm parchment cream, ochre gold, brick red, muted sage, dusty blue, deep indigo ink. Clear shapes readable on a phone. Full composition fills canvas edge to edge, retain a little breathing space around subjects. No outer card frame, no lettering, no numerals, no title, no watermark. No painterly texture, gradients, bloom, smooth curves, modern digital painting, isometric view or busy micro-detail. Card subject: The Star: an adult woman in a simple pale blue classical dress kneels at the edge of a small pond, pouring water from two clay jugs onto land and into water. One large eight-pointed gold star overhead with seven smaller stars, green ground, a single tree and small bird in background. Quiet renewal, large readable shapes."
+    },
+    {
+      "id": "tarot_moon",
+      "name": "月亮",
+      "number": 18,
+      "roman": "XVIII",
+      "source": "art-source/tarot-2026-11-05/raw/tarot_moon.png",
+      "prompt": "Use case: stylized-concept. Asset type: illustration for a collectible pixel-art tarot card in a Terraria-inspired dark fantasy card game. Refer to the traditional 1909 Rider-Waite-Smith major-arcana composition and its familiar symbolic objects, reinterpreted as original small-scale 16-bit game pixel art. Portrait 2:3 composition, straight-on flat illustration. Render as an 80 by 120 logical-pixel scene enlarged with nearest-neighbor: chunky square pixels, confident one-pixel ink outlines, simple readable silhouettes, about 24-32 flat colors, two or three-tone shading, large clean color clusters. Warm parchment cream, ochre gold, brick red, muted sage, dusty blue, deep indigo ink. Clear shapes readable on a phone. Full composition fills canvas edge to edge, retain a little breathing space around subjects. No outer card frame, no lettering, no numerals, no title, no watermark. No painterly texture, gradients, bloom, smooth curves, modern digital painting, isometric view or busy micro-detail. Card subject: The Moon: a large pale crescent moon with a subtle face above a winding path between two stone towers. A dog and a wolf stand on opposite sides howling up, a red crayfish emerges from a blue pool in the foreground. Indigo twilight, ochre light, stepped square pixels, dreamlike and mysterious."
+    },
+    {
+      "id": "tarot_sun",
+      "name": "太阳",
+      "number": 19,
+      "roman": "XIX",
+      "source": "art-source/tarot-2026-11-05/raw/tarot_sun.png",
+      "prompt": "Use case: stylized-concept. Asset type: illustration for a collectible pixel-art tarot card in a Terraria-inspired dark fantasy card game. Refer to the traditional 1909 Rider-Waite-Smith major-arcana composition and its familiar symbolic objects, reinterpreted as original small-scale 16-bit game pixel art. Portrait 2:3 composition, straight-on flat illustration. Render as an 80 by 120 logical-pixel scene enlarged with nearest-neighbor: chunky square pixels, confident one-pixel ink outlines, simple readable silhouettes, about 24-32 flat colors, two or three-tone shading, large clean color clusters. Warm parchment cream, ochre gold, brick red, muted sage, dusty blue, deep indigo ink. Clear shapes readable on a phone. Full composition fills canvas edge to edge, retain a little breathing space around subjects. No outer card frame, no lettering, no numerals, no title, no watermark. No painterly texture, gradients, bloom, smooth curves, modern digital painting, isometric view or busy micro-detail. Card subject: The Sun: a radiant large golden sun with a calm simple face above a small cheerful rider on a white horse. Rider wears a simple red and ivory tunic and holds a flowing red banner. Low stone wall and four large sunflowers behind, bright cream-yellow sky, joyful clear silhouettes."
+    },
+    {
+      "id": "tarot_judgement",
+      "name": "审判",
+      "number": 20,
+      "roman": "XX",
+      "source": "art-source/tarot-2026-11-05/raw/tarot_judgement.png",
+      "prompt": "Use case: stylized-concept. Asset type: illustration for a collectible pixel-art tarot card in a Terraria-inspired dark fantasy card game. Refer to the traditional 1909 Rider-Waite-Smith major-arcana composition and its familiar symbolic objects, reinterpreted as original small-scale 16-bit game pixel art. Portrait 2:3 composition, straight-on flat illustration. Render as an 80 by 120 logical-pixel scene enlarged with nearest-neighbor: chunky square pixels, confident one-pixel ink outlines, simple readable silhouettes, about 24-32 flat colors, two or three-tone shading, large clean color clusters. Warm parchment cream, ochre gold, brick red, muted sage, dusty blue, deep indigo ink. Clear shapes readable on a phone. Full composition fills canvas edge to edge, retain a little breathing space around subjects. No outer card frame, no lettering, no numerals, no title, no watermark. No painterly texture, gradients, bloom, smooth curves, modern digital painting, isometric view or busy micro-detail. Card subject: Judgement: a large adult angel with red wings emerges from chunky clouds, blowing a golden trumpet with a small ivory banner carrying a red cross. Below, several adult figures in simple pale robes rise with arms lifted from opened stone sarcophagi, blue water and distant indigo mountains. Awakening and renewal, no gore, clean readable arrangement."
+    },
+    {
+      "id": "tarot_world",
+      "name": "世界",
+      "number": 21,
+      "roman": "XXI",
+      "source": "art-source/tarot-2026-11-05/raw/tarot_world.png",
+      "prompt": "Use case: stylized-concept. Asset type: illustration for a collectible pixel-art tarot card in a Terraria-inspired dark fantasy card game. Refer to the traditional 1909 Rider-Waite-Smith major-arcana composition and its familiar symbolic objects, reinterpreted as original small-scale 16-bit game pixel art. Portrait 2:3 composition, straight-on flat illustration. Render as an 80 by 120 logical-pixel scene enlarged with nearest-neighbor: chunky square pixels, confident one-pixel ink outlines, simple readable silhouettes, about 24-32 flat colors, two or three-tone shading, large clean color clusters. Warm parchment cream, ochre gold, brick red, muted sage, dusty blue, deep indigo ink. Clear shapes readable on a phone. Full composition fills canvas edge to edge, retain a little breathing space around subjects. No outer card frame, no lettering, no numerals, no title, no watermark. No painterly texture, gradients, bloom, smooth curves, modern digital painting, isometric view or busy micro-detail. Card subject: The World: an adult woman in a flowing violet classical robe holds a short wand in each hand inside a large oval green laurel wreath bound by two red ribbons. Four guardian heads in the corners: human angel, eagle, lion and bull. Soft cream background and distant blue clouds, harmonious complete oval composition, clearly separated symbols."
+    }
+  ],
+  "backs": [
+  {
+    "id": "tarot_back",
+    "name": "塔罗卡背",
+    "size": [
+      96,
+      160
+    ],
+    "source": "art-source/tarot-2026-11-05/raw/tarot_back.png",
+    "prompt": "Use case: stylized-concept. Asset: the full reverse side of a pixel-art tarot card for a Terraria-inspired dark-fantasy card game. Flat straight-on portrait playing-card design, about 96 by 160 logical pixels enlarged with crisp nearest-neighbor square blocks. Exact 180-degree rotational symmetry. Deep midnight indigo background with a restrained tiny gold star pattern. One large central eight-pointed gold compass star enclosed by two thin concentric diamond-shaped gold lines. Two small crescent moons mirrored above and below the star, four restrained laurel sprigs at the corners, stepped gold pixel borders and ivory tiny corner studs. Classic occult tarot feel, simple readable geometric iconography, bold clusters, limited navy/ochre-gold/cream/teal palette. Entire card reverse fills the canvas, no perspective, no photographed physical objects, no lettering, no numbers, no title, no card faces, no gradients, no smooth digital painting."
+  },
+  {
+    "id": "ordinary_back",
+    "name": "普通卡背",
+    "size": [
+      100,
+      141
+    ],
+    "source": "art-source/tarot-2026-11-05/raw/ordinary_back.png",
+    "prompt": "Use case: stylized-concept. Asset: the full reverse side of an ordinary monster card in a Terraria-inspired pixel card game. Flat straight-on portrait card, width to height 100:141, small-scale 16-bit pixel art, visibly square clustered pixels and hard ink edges, limited 24-32 colors. Exact 180-degree rotational symmetry. Deep slate-navy worn leather center inset in a dark steel-blue and dark wood frame with four small square brass rivets. A single prominent cyan-blue faceted diamond crystal at the center, held in a simple antique gold four-pointed mounting. Stepped blue corner plates and a sparse geometric woven border, enough quiet space around the crystal for a clear readable silhouette. Coordinates and ornament balanced in both orientations. Match dark blue Terraria inventory equipment and the game's existing blue metal card frames. The whole card reverse fills the canvas. No letters, no numerals, no names, no character portraits, no watermark, no perspective mockup, no soft lighting, no busy intricate engraving."
+  }
+]
+}
