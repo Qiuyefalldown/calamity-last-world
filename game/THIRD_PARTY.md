@@ -1,6 +1,6 @@
 # 第三方素材与组件
 
-本项目以源码展示版公开。原创项目代码未附加开源许可证；以下第三方许可仅适用于各自组件，不扩展到项目其他代码或素材。
+原创项目代码未附加开源许可证。以下第三方许可适用于各自组件。
 
 ## Deckbuilder Framework
 
@@ -24,7 +24,7 @@ Godot Engine 依 MIT License 发布。引擎署名及第三方声明见 https://
 
 ## Wiki 精灵与来源清单
 
-本机开发版本使用了从 Terraria 与 Calamity 官方 Wiki 获取的未修改精灵。各文件来源页面、原始尺寸记录在 `assets/sprites/sources.json`。源码展示版公开仓库不包含这些 Wiki 原图，也不表示它们可自动再发行。
+本机开发版本使用了从 Terraria 与 Calamity 官方 Wiki 获取的未修改精灵。各文件来源页面、原始尺寸记录在 `assets/sprites/sources.json`。Wiki 原图供本机开发使用，公开仓库保留来源清单并使用程序占位图。
 
 Terraria 美术归 Re-Logic 所有，Calamity 美术归各自权利人所有。来源清单仅用于追溯，不改变素材权利状态。缺少原图时，公开演示使用项目程序绘制的占位图；展示图不包含 Wiki 原图。
 
